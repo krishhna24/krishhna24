@@ -185,7 +185,7 @@ velero-io/velero          10k     27      e2e · CSI snapshots · kind
 kubeedge/kubeedge         7.7k    1       edge runtime · image refs
 excalidraw/excalidraw     137k    2       editor · svg export
 
-last 12 months   1429 contributions   562 commits   112 pull requests
+last 12 months   1430 contributions   562 commits   112 pull requests
 ```
 <!-- STATS:END -->
 
