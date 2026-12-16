@@ -183,7 +183,7 @@ REPOSITORY                STARS   MERGED  AREAS
 kubernetes/kubernetes     128k    29      api-machinery · storage · auth · cli
 velero-io/velero          10k     28      e2e · CSI snapshots · kind
 kubeedge/kubeedge         7.7k    1       edge runtime · image refs
-excalidraw/excalidraw     137k    2       editor · svg export
+excalidraw/excalidraw     138k    2       editor · svg export
 
 last 12 months   1432 contributions   563 commits   114 pull requests
 ```
