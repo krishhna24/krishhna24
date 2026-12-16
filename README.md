@@ -180,12 +180,12 @@ kind so they're tested in CI.
 <!-- STATS:START -->
 ```text
 REPOSITORY                STARS   MERGED  AREAS
-kubernetes/kubernetes     129k    29      api-machinery · storage · auth · cli
+kubernetes/kubernetes     128k    29      api-machinery · storage · auth · cli
 velero-io/velero          10k     28      e2e · CSI snapshots · kind
 kubeedge/kubeedge         7.7k    1       edge runtime · image refs
 excalidraw/excalidraw     137k    2       editor · svg export
 
-last 12 months   1431 contributions   562 commits   114 pull requests
+last 12 months   1432 contributions   563 commits   114 pull requests
 ```
 <!-- STATS:END -->
 
