@@ -181,11 +181,11 @@ kind so they're tested in CI.
 ```text
 REPOSITORY                STARS   MERGED  AREAS
 kubernetes/kubernetes     128k    31      api-machinery · storage · auth · cli
-velero-io/velero          10k     28      e2e · CSI snapshots · kind
+velero-io/velero          10k     29      e2e · CSI snapshots · kind
 kubeedge/kubeedge         7.7k    1       edge runtime · image refs
 excalidraw/excalidraw     138k    2       editor · svg export
 
-last 12 months   1432 contributions   560 commits   114 pull requests
+last 12 months   1433 contributions   561 commits   114 pull requests
 ```
 <!-- STATS:END -->
 
